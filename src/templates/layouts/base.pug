@@ -1,0 +1,19 @@
+block vars
+doctype html
+html(lang="ru")
+  head
+    meta(charset="utf-8")
+    meta(name="viewport", content="width=device-width, initial-scale=1")
+    title Frontend boilerplate
+    link(href="/img/logo_pic.svg", rel="icon", type="image/svg+xml")
+    link(href="/css/styles.css", rel="stylesheet")
+    script(src="/js/app.js")
+    block head_tail
+  body(class=`${bodyExtraClass || ""}`)
+    .wrapper
+      include ../blocks/header
+
+      main.main
+        block content
+
+      include ../blocks/footer

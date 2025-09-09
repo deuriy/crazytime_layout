@@ -1,0 +1,7 @@
+@mixin section-bottom-spacing {
+  margin-bottom: 5rem;
+
+  @include media-breakpoint-up(xxl) {
+    margin-bottom: 12.5rem;
+  }
+}
