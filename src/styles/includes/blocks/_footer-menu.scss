@@ -1,0 +1,28 @@
+.footer-menu {
+  overflow: hidden;
+  transition: max-height 0.3s ease-in-out, opacity 0.3s ease-in-out;
+  max-height: 500px;
+  opacity: 1;
+
+  &--collapsed {
+    max-height: 0;
+    opacity: 0;
+  }
+
+  &__list {
+    list-style: none;
+  }
+
+  &__item {
+    & + .footer-menu__item {
+      margin-top: 12px;
+    }
+  }
+
+  &__link {
+    color: #fff;
+    font-size: 16px;
+    line-height: 1.4;
+    text-decoration: none;
+  }
+}

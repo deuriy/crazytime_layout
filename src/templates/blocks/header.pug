@@ -1,1 +1,17 @@
 header.header
+  .container
+    .header__inner
+      a(href="/").header__logo
+        img(src="/img/logo.webp", alt="logo").header__logo-img
+      a(href="/").bonus-btn
+        .bonus-btn__logo
+          img(src="/img/poker_stars.svg", alt="poker stars").bonus-btn__logo-img
+        .bonus-btn__text 200K UAH + 500 FS
+        .bonus-btn__icon
+          img(src="/img/crazytime_casino.webp", alt="crazytime casino").bonus-btn__icon-img
+      .header__btns
+        a(href="/login.html").btn-outline-grey
+          span.ico.ico--user
+          | Log In
+        a(href="#").btn-outline-grey(data-mobile-menu-toggle, aria-label="Open mobile menu", aria-expanded="false")
+          span.ico.ico--lines

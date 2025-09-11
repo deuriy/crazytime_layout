@@ -1,0 +1,25 @@
+.header {
+  padding: 8px 0;
+  background: #121010;
+
+  &__inner {
+    display: grid;
+    grid-template-columns: repeat(2, auto) 1fr;
+    align-items: center;
+    gap: 4px;
+  }
+
+  &__logo {
+    display: block;
+    width: 52px;
+    margin-right: 4px;
+    margin-bottom: -8px;
+  }
+
+  &__btns {
+    display: grid;
+    grid-auto-flow: column;
+    gap: 4px;
+    margin-left: auto;
+  }
+}

@@ -1,0 +1,14 @@
+.stream-intro {
+  // padding: 16px 0;
+  &__title {
+    font-weight: 900;
+    font-size: 28px;
+    line-height: 1.2;
+
+    background: linear-gradient(90deg, #FFE6A7 0%, #A4A3FF 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-fill-color: transparent;
+  }
+}

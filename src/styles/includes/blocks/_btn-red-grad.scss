@@ -1,0 +1,26 @@
+.btn-red-grad {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 7px 8px;
+  background: linear-gradient(90deg, #FF290D 0%, #BE2000 100%);
+  color: #fff;
+  backdrop-filter: blur(7px);
+  border-radius: 100px;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 1.25;
+
+  &--live {
+    text-transform: uppercase;
+
+    &::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #EAFF4B;
+    }
+  }
+}

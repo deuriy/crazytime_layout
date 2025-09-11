@@ -1,0 +1,16 @@
+.footer-logos {
+  padding: 24px 10px;
+  background: rgba(255, 255, 255, 0.05);
+  
+  &__title {
+    
+  }
+
+  &__list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+  }
+}

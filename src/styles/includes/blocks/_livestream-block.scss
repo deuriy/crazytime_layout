@@ -1,0 +1,40 @@
+.livestream-block {
+  display: grid;
+  grid-template-areas: "wrapper";
+  // padding: 40px 0;
+
+  &::before,
+  &::after,
+  &__live,
+  &__play-btn {
+    grid-area: wrapper;
+  }
+  
+  &::before {
+    content: '';
+    padding-top: 53.335vw;
+    background: url('../img/livestream_img.webp') right top / 193px auto no-repeat, url('../img/livestream_img_bg.webp') 60% 43% / auto 143% no-repeat;
+    border-bottom-right-radius: 12px;
+    border-bottom-left-radius: 12px;
+  }
+
+  &::after {
+    content: '';
+    background: rgba(54, 13, 13, 0.4);
+    border-bottom-right-radius: 12px;
+    border-bottom-left-radius: 12px;
+  }
+
+  &__live {
+    align-self: start;
+    justify-self: start;
+    margin-top: 7px;
+    margin-left: 10px;
+  }
+
+  &__play-btn {
+    z-index: 1;
+    align-self: center;
+    justify-self: center;
+  }
+}

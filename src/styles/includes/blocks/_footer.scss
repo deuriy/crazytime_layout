@@ -1,0 +1,17 @@
+.footer {
+  padding: 60px 0;
+  background: #121010 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='375' height='1173' fill='none'%3E%3Cg filter='url(%23a)'%3E%3Cellipse cx='75.708' cy='301.611' fill='%23480072' fill-opacity='.2' rx='149.252' ry='155.998' transform='rotate(14.075 75.708 301.611)'/%3E%3C/g%3E%3Cg filter='url(%23b)'%3E%3Cellipse cx='372.135' cy='575.834' fill='%235452AC' fill-opacity='.3' rx='121.059' ry='178.492' transform='rotate(-65.164 372.135 575.834)'/%3E%3C/g%3E%3Cg filter='url(%23c)'%3E%3Cellipse cx='245.284' cy='1025.37' fill='%235452AC' fill-opacity='.2' rx='121.059' ry='225.372' transform='rotate(-78.265 245.284 1025.37)'/%3E%3C/g%3E%3Cg filter='url(%23d)'%3E%3Cellipse cx='60.808' cy='59.994' fill='%235452AC' fill-opacity='.2' rx='140.363' ry='261.311' transform='rotate(22.235 60.808 59.994)'/%3E%3C/g%3E%3Cdefs%3E%3Cfilter id='a' width='1099.39' height='1111.28' x='-473.988' y='-254.032' color-interpolation-filters='sRGB' filterUnits='userSpaceOnUse'%3E%3CfeFlood flood-opacity='0' result='BackgroundImageFix'/%3E%3CfeBlend in='SourceGraphic' in2='BackgroundImageFix' result='shape'/%3E%3CfeGaussianBlur result='effect1_foregroundBlur_10084_1848' stdDeviation='200'/%3E%3C/filter%3E%3Cfilter id='b' width='799.644' height='726.037' x='-27.687' y='212.815' color-interpolation-filters='sRGB' filterUnits='userSpaceOnUse'%3E%3CfeFlood flood-opacity='0' result='BackgroundImageFix'/%3E%3CfeBlend in='SourceGraphic' in2='BackgroundImageFix' result='shape'/%3E%3CfeGaussianBlur result='effect1_foregroundBlur_10084_1848' stdDeviation='115'/%3E%3C/filter%3E%3Cfilter id='c' width='904.101' height='714.235' x='-206.767' y='668.25' color-interpolation-filters='sRGB' filterUnits='userSpaceOnUse'%3E%3CfeFlood flood-opacity='0' result='BackgroundImageFix'/%3E%3CfeBlend in='SourceGraphic' in2='BackgroundImageFix' result='shape'/%3E%3CfeGaussianBlur result='effect1_foregroundBlur_10084_1848' stdDeviation='115'/%3E%3C/filter%3E%3Cfilter id='d' width='846.565' height='1015.39' x='-362.475' y='-447.701' color-interpolation-filters='sRGB' filterUnits='userSpaceOnUse'%3E%3CfeFlood flood-opacity='0' result='BackgroundImageFix'/%3E%3CfeBlend in='SourceGraphic' in2='BackgroundImageFix' result='shape'/%3E%3CfeGaussianBlur result='effect1_foregroundBlur_10084_1848' stdDeviation='130'/%3E%3C/filter%3E%3C/defs%3E%3C/svg%3E") center / cover;
+  color: #fff;
+
+  &__logo {
+    display: block;
+    width: 69px;
+    margin: 0 auto 20px;
+  }
+
+  &__copyright {
+    font-size: 12px;
+    line-height: 1.3;
+    text-align: center;
+  }
+}
